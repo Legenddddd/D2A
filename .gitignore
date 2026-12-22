@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+data/
+checkpoint/
+checkpoints/
+*.pth
+*.pt
+*.log
+CEC-CVPR2021/
