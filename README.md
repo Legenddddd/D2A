@@ -6,7 +6,7 @@ Li-Jun Zhao, Zhen-Duo Chen, Yongxin Wang, Xin Luo, and Xin-Shun Xu
 
 **CVPR 2025**
 
-[![Paper](https://img.shields.io/badge/Paper-2F6FEB?style=for-the-badge&logo=readthedocs&logoColor=white)](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhao_Attraction_Diminishing_and_Distributing_for_Few-Shot_Class-Incremental_Learning_CVPR_2025_paper.pdf)
+[![Paper](https://img.shields.io/badge/Paper-CVPR%202025-B31B1B)](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhao_Attraction_Diminishing_and_Distributing_for_Few-Shot_Class-Incremental_Learning_CVPR_2025_paper.pdf)
 
 </div>
 
